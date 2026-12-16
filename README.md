@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/youssef271073/M3DL/actions/workflows/ci.yml"><img src="https://github.com/youssef271073/M3DL/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://github.com/yousseflabeb/M3DL/actions/workflows/ci.yml"><img src="https://github.com/yousseflabeb/M3DL/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" /></a>
   <img src="https://img.shields.io/badge/Node-%E2%89%A520-339933.svg" alt="Node >= 20" />
   <img src="https://img.shields.io/badge/Platform-Web_%7C_Android_%7C_iOS-lightgrey.svg" alt="Web / Android / iOS" />
@@ -74,7 +74,7 @@ The product ships as a **web app (PWA)**, native **Android & iOS apps** (Capacit
 | **`www/`** | The main app: **109 HTML pages** across 4 roles (32 trainee, 20 coach, 18 owner, 13 super-owner, 9 auth/landing). Served as a PWA with offline support and wrapped by Capacitor for native builds. |
 | **`m3dl-backend/`** | Express 5 API with layered structure (`auth/`, `controllers/`, `services/`, `middlewares/`, `routes/`, `engine/`). Prisma 6 ORM over PostgreSQL with **96 models**. |
 | **`api/index.js`** | Vercel serverless entry point — reuses the Express app and skips `listen`/Socket.IO/schedulers when running on Vercel. |
-| **`m3dl-website/`** | Official marketing site (Next.js 16, App Router, TypeScript, Framer Motion) — mirrored in its own repo: [M3DL-Website](https://github.com/youssef271073/M3DL-Website). |
+| **`m3dl-website/`** | Official marketing site (Next.js 16, App Router, TypeScript, Framer Motion) — mirrored in its own repo: [M3DL-Website](https://github.com/yousseflabeb/M3DL-Website). |
 | **`m3dl-control/`** | Standalone **Command Center** admin app: PostgreSQL access, JWT auth, **TOTP two-factor auth** (otplib + QR codes). |
 | **`android/`, `ios/`** | Capacitor native shells; release APKs are published from CI (v2.1.x series). |
 | **`supabase/`** | Supabase project configuration (storage/auth integration). |
@@ -121,7 +121,7 @@ The product ships as a **web app (PWA)**, native **Android & iOS apps** (Capacit
 ### Setup
 
 ```bash
-git clone https://github.com/youssef271073/M3DL.git
+git clone https://github.com/yousseflabeb/M3DL.git
 cd M3DL
 
 npm install                             # root deps + `prisma generate` (postinstall)
@@ -148,7 +148,7 @@ M3DL/
 ├── www/                    # Main PWA frontend (109 pages, 4 roles)
 ├── m3dl-backend/           # Express + Prisma API (96 models)
 ├── api/                    # Vercel serverless entry point
-├── m3dl-website/           # Marketing site (Next.js 16) → github.com/youssef271073/M3DL-Website
+├── m3dl-website/           # Marketing site (Next.js 16) → github.com/yousseflabeb/M3DL-Website
 ├── m3dl-control/           # Command Center admin app (JWT + TOTP 2FA)
 ├── supabase/               # Supabase project config
 ├── android/, ios/          # Capacitor native shells
